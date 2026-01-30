@@ -1,6 +1,6 @@
 # RFC: <título curto>
 
-**Status:** Proposto | Aceito | Depreciado | Substituído
+**Status:** Proposto | Aceito | Depreciado | Substituído  
 **Data:** 2024-01-15  
 **Autores:** João Silva  
 
