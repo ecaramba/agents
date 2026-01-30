@@ -6,7 +6,7 @@ Este material foi pensado para:
 - Times que **não têm hábito de documentar**
 - Sistemas **legados**
 - Uso prático no dia a dia (sem burocracia)
-- Sistemas Legados
+
 
 > Regra de ouro:
 > **Documentação simples, curta e honesta é melhor do que nenhuma documentação.**
@@ -143,10 +143,10 @@ sequenceDiagram
 
 ### Visualizar Diagramas Mermaid
 - [Mermaid Live Editor](https://mermaid.live) - Teste seus diagramas online
-- VS Code extensão "Mermaid Preview"
+- [VS Code extensão "Mermaid Preview"] (https://marketplace.visualstudio.com/items?itemName=vstirbu.vscode-mermaid-preview)
 - GitHub/GitLab renderizam automaticamente
 
----
+
 
 ## 📚 Recursos Adicionais
 
@@ -159,3 +159,4 @@ sequenceDiagram
 - [Como Criamos Alinhamento, Reduzimos Reuniões e Aceleramos Decisões Técnicas](https://www.linkedin.com/pulse/uma-hist%C3%B3ria-sobre-crescimento-caos-aprendizado-e-redu%C3%A7%C3%A3o-rojas-oldff/?trackingId=V%2FxUUy7PSDm8a%2Bz2j%2BtfLw%3D%3D)
 - "Why Write ADRs" - https://adr.github.io/
 - "Writing Good Documentation" - https://documentation.divio.com/
+- [text](https://github.com/joelparkerhenderson/architecture-decision-record?tab=readme-ov-file#what-is-an-architecture-decision-record)
